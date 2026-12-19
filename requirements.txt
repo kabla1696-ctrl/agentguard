@@ -1,0 +1,3 @@
+# Core engine (agentguard.py): no dependencies, pure stdlib.
+# Only needed to run AgentGuard as a Fetch.ai uAgent:
+uagents
